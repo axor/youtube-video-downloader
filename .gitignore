@@ -1,0 +1,21 @@
+# .gitignore para YouTube Video Downloader
+
+# Entornos virtuales
+venv/
+.env/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Descargas
+/downloads/
+
+# Archivos de configuración de VSCode
+.vscode/
+
+# Otros
+.DS_Store
+Thumbs.db
